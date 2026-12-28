@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Alpine peaks -->
+    <path
+        android:fillColor="#E2E8F0"
+        android:pathData="M24,72L45,38L56,56L67,42L84,72Z" />
+    <path
+        android:fillColor="#94A3B8"
+        android:pathData="M45,38L56,56L48,72L24,72Z" />
+    <!-- Amber tactical reticle -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M54,28a26,26 0 1,0 0,52a26,26 0 1,0 0,-52z"
+        android:strokeWidth="3"
+        android:strokeColor="#FBBF24" />
+    <path
+        android:fillColor="#FBBF24"
+        android:pathData="M52.5,20h3v10h-3zM52.5,78h3v10h-3zM20,52.5h10v3h-10zM78,52.5h10v3h-10z" />
+</vector>
